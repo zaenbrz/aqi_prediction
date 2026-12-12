@@ -29938,5 +29938,65 @@
       "humidity": 91,
       "condition": "broken clouds"
     }
+  },
+  {
+    "city": "Lahore",
+    "timestamp": "2026-12-12T17:45:33.166913Z",
+    "aqi_level": 5,
+    "components": {
+      "co": 1490.34,
+      "no": 0,
+      "no2": 17.68,
+      "o3": 47.27,
+      "so2": 3.31,
+      "pm2_5": 162.87,
+      "pm10": 211.96,
+      "nh3": 5.6
+    },
+    "weather": {
+      "temperature": 12.99,
+      "humidity": 88,
+      "condition": "mist"
+    }
+  },
+  {
+    "city": "Karachi",
+    "timestamp": "2026-12-12T17:45:33.323505Z",
+    "aqi_level": 3,
+    "components": {
+      "co": 224.25,
+      "no": 0,
+      "no2": 0.63,
+      "o3": 123.19,
+      "so2": 5.06,
+      "pm2_5": 35.52,
+      "pm10": 91.28,
+      "nh3": 0
+    },
+    "weather": {
+      "temperature": 17.9,
+      "humidity": 42,
+      "condition": "haze"
+    }
+  },
+  {
+    "city": "Islamabad",
+    "timestamp": "2026-12-12T17:45:33.573750Z",
+    "aqi_level": 4,
+    "components": {
+      "co": 900.27,
+      "no": 0,
+      "no2": 13.79,
+      "o3": 51.54,
+      "so2": 1.03,
+      "pm2_5": 67.4,
+      "pm10": 109.11,
+      "nh3": 4.27
+    },
+    "weather": {
+      "temperature": 11.51,
+      "humidity": 58,
+      "condition": "clear sky"
+    }
   }
 ]
